@@ -483,6 +483,8 @@ body.light-mode .header {
 
 /* 8. Featured project */
 
+/* 8. Featured project */
+
 .project-showcase {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -495,32 +497,36 @@ body.light-mode .header {
     box-shadow: var(--shadow);
 }
 
-.project-image-placeholder {
-    min-height: 300px;
+/* VulnScan screenshot gallery */
+
+.vulnscan-gallery {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background:
-        radial-gradient(circle at center,
-        rgba(32, 200, 120, 0.18),
-        transparent 65%),
-        #101713;
+    gap: 12px;
+    width: 100%;
+}
+
+.vulnscan-gallery img {
+    width: 100%;
+    display: block;
+    object-fit: contain;
+    background: #080e0b;
     border: 1px solid var(--border);
     border-radius: 12px;
-    text-align: center;
 }
 
-.project-image-placeholder span {
-    color: var(--primary);
-    font-size: 35px;
-    font-weight: 900;
-    letter-spacing: 5px;
+.vulnscan-main-image {
+    aspect-ratio: 16 / 9;
 }
 
-.project-image-placeholder p {
-    color: white;
-    margin-top: 10px;
+.vulnscan-gallery-secondary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.vulnscan-gallery-secondary img {
+    aspect-ratio: 4 / 3;
 }
 
 .project-details h3 {
@@ -528,9 +534,25 @@ body.light-mode .header {
     margin-bottom: 15px;
 }
 
+.project-details h4 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
 .project-details > p:not(.eyebrow):not(.ethics-note) {
     color: var(--muted);
     margin-bottom: 20px;
+}
+
+.project-features {
+    padding-left: 20px;
+    margin-bottom: 22px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.project-features li {
+    margin-bottom: 8px;
 }
 
 .project-tech {
@@ -554,7 +576,6 @@ body.light-mode .header {
     font-size: 12px;
     color: var(--muted);
 }
-
 
 /* 9. Certifications */
 
