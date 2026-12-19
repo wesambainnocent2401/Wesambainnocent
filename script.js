@@ -403,7 +403,7 @@ const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
 // Replace this with your actual Formspree endpoint later.
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjbvegn";
 
 if (contactForm && formMessage) {
     contactForm.addEventListener("submit", async event => {
