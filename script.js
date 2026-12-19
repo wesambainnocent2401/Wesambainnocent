@@ -75,7 +75,15 @@ const savedLanguage = localStorage.getItem("portfolio-language");
 if (savedLanguage === "en" || savedLanguage === "sw") {
     changeLanguage(savedLanguage);
 }
+document.querySelectorAll("[data-en-placeholder]").forEach(element => {
+    const placeholder = currentLanguage === "sw"
+        ? element.dataset.swPlaceholder
+        : element.dataset.enPlaceholder;
 
+    if (placeholder) {
+        element.placeholder = placeholder;
+    }
+});
 
 /* 3. Dark and light mode */
 
