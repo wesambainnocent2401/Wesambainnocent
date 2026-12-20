@@ -483,8 +483,6 @@ body.light-mode .header {
 
 /* 8. Featured project */
 
-/* 8. Featured project */
-
 .project-showcase {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -513,6 +511,19 @@ body.light-mode .header {
     background: #080e0b;
     border: 1px solid var(--border);
     border-radius: 12px;
+    cursor: zoom-in;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.vulnscan-gallery img:hover {
+    border-color: var(--primary);
+    transform: scale(1.01);
+}
+
+.vulnscan-gallery img:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
 }
 
 .vulnscan-main-image {
@@ -577,38 +588,12 @@ body.light-mode .header {
     color: var(--muted);
 }
 
-/* 9. Certifications */
 
-.certification-card {
-    max-width: 750px;
-    margin: auto;
-    padding: 35px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--primary);
-    border-radius: 12px;
-}
-
-.certification-card h3 {
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-.certification-card p {
-    color: var(--muted);
-    margin-bottom: 13px;
-}
-
-.certification-card span {
-    margin-top: 12px;
-}
-
-
-/* 10. Learning journey */
+/* 9. Learning journey */
 
 .journey-content {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
 
@@ -643,7 +628,7 @@ body.light-mode .header {
 }
 
 
-/* 11. Interactive terminal */
+/* 10. Interactive terminal */
 
 .terminal-window {
     max-width: 800px;
@@ -719,7 +704,7 @@ body.light-mode .header {
 }
 
 
-/* 12. Statistics */
+/* 11. Statistics */
 
 .stats-grid {
     display: grid;
@@ -747,7 +732,7 @@ body.light-mode .header {
 }
 
 
-/* 13. Contact section */
+/* 12. Contact section */
 
 .contact-content {
     display: grid;
@@ -809,7 +794,7 @@ body.light-mode .header {
 }
 
 
-/* 14. Social media */
+/* 13. Social media */
 
 .social-grid {
     display: flex;
@@ -837,7 +822,7 @@ body.light-mode .header {
 }
 
 
-/* 15. Support section */
+/* 14. Support section */
 
 .support-card {
     max-width: 800px;
@@ -865,7 +850,7 @@ body.light-mode .header {
 }
 
 
-/* 16. Footer */
+/* 15. Footer */
 
 .footer {
     padding: 55px 0 25px;
@@ -908,7 +893,7 @@ body.light-mode .header {
 }
 
 
-/* 17. Back to top */
+/* 16. Back to top */
 
 .back-to-top {
     position: fixed;
@@ -936,7 +921,7 @@ body.light-mode .header {
 }
 
 
-/* 18. Scroll animations */
+/* 17. Scroll animations */
 
 .reveal {
     opacity: 0;
@@ -951,7 +936,7 @@ body.light-mode .header {
 }
 
 
-/* 19. Profile image overlay */
+/* 18. Profile image overlay */
 
 .profile-overlay {
     position: fixed;
@@ -1001,6 +986,68 @@ body.light-mode .header {
 }
 
 
+/* 19. VulnScan screenshot lightbox */
+
+.image-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.94);
+    backdrop-filter: blur(8px);
+}
+
+.image-lightbox.show {
+    display: flex;
+}
+
+.lightbox-content {
+    width: min(100%, 1100px);
+    text-align: center;
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    margin: auto;
+    object-fit: contain;
+    border: 1px solid rgba(32, 200, 120, 0.35);
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-content p {
+    color: #ffffff;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 28px;
+    width: 45px;
+    height: 45px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 30px;
+    line-height: 1;
+    transition: var(--transition);
+}
+
+.lightbox-close:hover {
+    background: var(--primary);
+    color: #08140d;
+}
+
+
 /* 20. Custom cursor for desktop */
 
 @media (pointer: fine) {
@@ -1032,10 +1079,6 @@ body.light-mode .header {
     }
 
     .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .journey-content {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -1131,10 +1174,6 @@ body.light-mode .header {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .project-image-placeholder {
-        min-height: 230px;
-    }
-
     .section-heading {
         margin-bottom: 35px;
     }
@@ -1214,6 +1253,19 @@ body.light-mode .header {
 
     .support-card h2 {
         font-size: 26px;
+    }
+
+    .image-lightbox {
+        padding: 15px;
+    }
+
+    .lightbox-content img {
+        max-height: 70vh;
+    }
+
+    .lightbox-close {
+        top: 12px;
+        right: 12px;
     }
 
 }
