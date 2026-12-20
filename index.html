@@ -17,7 +17,8 @@
         <a href="#home" class="logo">WI<span>.</span></a>
 
         <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            type="button" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="navLinks">☰</button>
 
         <div class="nav-links" id="navLinks">
             <a href="#home" data-en="Home" data-sw="Mwanzo">Home</a>
@@ -252,117 +253,144 @@
             </div>
         </div>
     </section>
-<---projects--->
-    
-<section class="section" id="projects">
-    <div class="container">
 
-        <div class="section-heading">
-            <p class="ey-ebrow"
-                data-en="MY PRACTICAL WORK"
-                data-sw="KAZI ZANGU ZA VITENDO">
-                MY PRACTICAL WORK
-            </p>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="container">
 
-            <h2 data-en="Featured Project" data-sw="Mradi Mkuu">
-                Featured Project
-            </h2>
-        </div>
+            <div class="section-heading">
+                <p class="eyebrow"
+                    data-en="MY PRACTICAL WORK"
+                    data-sw="KAZI ZANGU ZA VITENDO">
+                    MY PRACTICAL WORK
+                </p>
 
-        <div class="project-showcase">
+                <h2 data-en="Featured Project" data-sw="Mradi Mkuu">
+                    Featured Project
+                </h2>
+            </div>
 
-            <div class="project-image">
-                <div class="vulnscan-gallery">
-                    <img
-                        src="assets/vulnscan-home.png"
-                        alt="VulnScan website security scanner homepage"
-                        class="vulnscan-main-image">
+            <div class="project-showcase">
 
-                    <div class="vulnscan-gallery-secondary">
+                <div class="project-image">
+                    <div class="vulnscan-gallery">
                         <img
-                            src="assets/vulnscan-results.png"
-                            alt="VulnScan example security scan results">
+                            src="assets/vulnscan-home.png"
+                            alt="VulnScan website security scanner homepage"
+                            class="vulnscan-main-image"
+                            tabindex="0"
+                            role="button"
+                            aria-label="Enlarge VulnScan homepage screenshot">
 
-                        <img
-                            src="assets/vulnscan-findings.png"
-                            alt="VulnScan security findings and report">
+                        <div class="vulnscan-gallery-secondary">
+                            <img
+                                src="assets/vulnscan-results.png"
+                                alt="VulnScan example security scan results"
+                                tabindex="0"
+                                role="button"
+                                aria-label="Enlarge VulnScan results screenshot">
+
+                            <img
+                                src="assets/vulnscan-findings.png"
+                                alt="VulnScan security findings and report"
+                                tabindex="0"
+                                role="button"
+                                aria-label="Enlarge VulnScan findings screenshot">
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="project-details">
+                <div class="project-details">
 
-                <p class="eyebrow"
-                    data-en="FLAGSHIP PROJECT"
-                    data-sw="MRADI MKUU">
-                    FLAGSHIP PROJECT
-                </p>
+                    <p class="eyebrow"
+                        data-en="FLAGSHIP PROJECT"
+                        data-sw="MRADI MKUU">
+                        FLAGSHIP PROJECT
+                    </p>
 
-                <h3>VulnScan</h3>
+                    <h3>VulnScan</h3>
 
-                <p
-                    data-en="A web-based security scanner built to help website owners identify common security weaknesses. It performs automated checks and generates reports explaining security findings and possible improvements."
-                    data-sw="Kichanganuzi cha usalama wa tovuti kinachosaidia wamiliki kutambua udhaifu wa kawaida wa kiusalama. Hufanya ukaguzi wa kiotomatiki na kutoa ripoti zinazoeleza matokeo na maboresho yanayowezekana.">
-                    A web-based security scanner built to help website owners
-                    identify common security weaknesses. It performs automated
-                    checks and generates reports explaining security findings
-                    and possible improvements.
-                </p>
+                    <p
+                        data-en="A web-based security scanner built to help website owners identify common security weaknesses. It performs automated checks and generates reports explaining security findings and possible improvements."
+                        data-sw="Kichanganuzi cha usalama wa tovuti kinachosaidia wamiliki kutambua udhaifu wa kawaida wa kiusalama. Hufanya ukaguzi wa kiotomatiki na kutoa ripoti zinazoeleza matokeo na maboresho yanayowezekana.">
+                        A web-based security scanner built to help website owners
+                        identify common security weaknesses. It performs automated
+                        checks and generates reports explaining security findings
+                        and possible improvements.
+                    </p>
 
-                <h4>Key Features</h4>
+                    <h4>Key Features</h4>
 
-                <ul class="project-features">
-                    <li>Website ownership verification</li>
-                    <li>HTTPS and SSL certificate checks</li>
-                    <li>TLS protocol checks</li>
-                    <li>Security headers and cookie checks</li>
-                    <li>Exposed file checks</li>
-                    <li>Security findings with severity levels</li>
-                    <li>PDF security report generation</li>
-                </ul>
+                    <ul class="project-features">
+                        <li>Website ownership verification</li>
+                        <li>HTTPS and SSL certificate checks</li>
+                        <li>TLS protocol checks</li>
+                        <li>Security headers and cookie checks</li>
+                        <li>Exposed file checks</li>
+                        <li>Security findings with severity levels</li>
+                        <li>PDF security report generation</li>
+                    </ul>
 
-                <div class="project-tech">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="https://vulnscan-pryg.onrender.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary">
+                            Live Demo
+                        </a>
+
+                        <a href="https://github.com/wesambainnocent2401/vulnscan"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline">
+                            GitHub Source
+                        </a>
+
+                    </div>
+
+                    <p class="ethics-note">
+                        Ethical use: Only scan websites you own or have explicit
+                        permission to test. VulnScan performs automated checks
+                        and does not replace a full security audit.
+                    </p>
+
                 </div>
-
-                <div class="project-buttons">
-
-                    <a href="https://vulnscan-pryg.onrender.com"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-primary">
-                        Live Demo
-                    </a>
-
-                    <a href="https://github.com/wesambainnocent2401/vulnscan"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline">
-                        GitHub Source
-                    </a>
-
-                </div>
-
-                <p class="ethics-note">
-                    Ethical use: Only scan websites you own or have explicit
-                    permission to test. VulnScan performs automated checks
-                    and does not replace a full security audit.
-                </p>
-
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-    
-    <div class="journey-card">
+    <!-- LEARNING JOURNEY -->
+    <section class="section" id="learning">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow"
+                    data-en="MY DEVELOPMENT"
+                    data-sw="MAENDELEO YANGU">
+                    MY DEVELOPMENT
+                </p>
+
+                <h2 data-en="Learning Journey" data-sw="Safari Yangu ya Kujifunza">
+                    Learning Journey
+                </h2>
+            </div>
+
+            <div class="journey-content">
+
+                <div class="journey-card">
                     <h3 data-en="Current Learning Areas" data-sw="Maeneo Ninayojifunza Kwa Sasa">
                         Current Learning Areas
                     </h3>
+
                     <ul>
                         <li data-en="Python programming" data-sw="Upangaji wa programu kwa Python">Python programming</li>
                         <li data-en="Linux and terminal fundamentals" data-sw="Misingi ya Linux na terminali">Linux and terminal fundamentals</li>
@@ -376,11 +404,13 @@
                     <h3 data-en="My Next Goals" data-sw="Malengo Yangu Yanayofuata">
                         My Next Goals
                     </h3>
+
                     <p data-en="Strengthen my programming and networking foundations, complete practical security projects and continue learning defensive and offensive security."
                        data-sw="Kuimarisha misingi yangu ya upangaji programu na mitandao, kukamilisha miradi ya vitendo ya usalama na kuendelea kujifunza usalama wa kujilinda na kushambulia.">
                         Strengthen my programming and networking foundations, complete practical security projects and continue learning defensive and offensive security.
                     </p>
                 </div>
+
             </div>
         </div>
     </section>
@@ -445,14 +475,17 @@
                     <h3 data-count="1">0</h3>
                     <p data-en="Featured Project" data-sw="Mradi Mkuu">Featured Project</p>
                 </div>
+
                 <div class="stat-card">
                     <h3 data-count="2">0</h3>
                     <p data-en="Security Focus Areas" data-sw="Maeneo ya Usalama">Security Focus Areas</p>
                 </div>
+
                 <div class="stat-card">
                     <h3 data-count="4">0</h3>
                     <p data-en="Learning Categories" data-sw="Makundi ya Kujifunza">Learning Categories</p>
                 </div>
+
                 <div class="stat-card">
                     <h3 data-count="0">0</h3>
                     <p data-en="Earned Certifications" data-sw="Vyeti Nilivyopata">Earned Certifications</p>
@@ -469,7 +502,9 @@
                     data-en="LET'S CONNECT" data-sw="TUWASILIANE">
                     LET'S CONNECT
                 </p>
+
                 <h2 data-en="Contact Me" data-sw="Wasiliana Nami">Contact Me</h2>
+
                 <p data-en="Open to mentorship, internship opportunities and meaningful technology collaborations."
                    data-sw="Niko tayari kupokea ushauri wa kitaalamu, fursa za mafunzo kazini na kushirikiana katika miradi yenye manufaa ya kiteknolojia.">
                     Open to mentorship, internship opportunities and meaningful technology collaborations.
@@ -538,6 +573,7 @@
                     data-en="FIND ME ONLINE" data-sw="NIPATE MTANDAONI">
                     FIND ME ONLINE
                 </p>
+
                 <h2 data-en="Connect With Me" data-sw="Ungana Nami">
                     Connect With Me
                 </h2>
@@ -546,12 +582,16 @@
             <div class="social-grid">
                 <a href="https://github.com/wesambainnocent2401"
                     target="_blank" rel="noopener noreferrer">GitHub</a>
+
                 <a href="https://www.linkedin.com/in/wesamba-innocent-26070a409/"
                     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
                 <a href="https://www.facebook.com/profile.php?id=61560791684169"
                     target="_blank" rel="noopener noreferrer">Facebook</a>
+
                 <a href="https://www.instagram.com/itswesamba"
                     target="_blank" rel="noopener noreferrer">Instagram</a>
+
                 <a href="https://www.tiktok.com/@mr_flex53"
                     target="_blank" rel="noopener noreferrer">TikTok</a>
             </div>
@@ -587,6 +627,27 @@
 
 </main>
 
+<!-- VULNSCAN IMAGE PREVIEW -->
+<div class="image-lightbox"
+    id="imageLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="VulnScan screenshot preview"
+    aria-hidden="true">
+
+    <button type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image preview">
+        &times;
+    </button>
+
+    <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImage">
+        <p id="lightboxCaption"></p>
+    </div>
+</div>
+
 <!-- FOOTER -->
 <footer class="footer">
     <div class="container">
@@ -620,7 +681,7 @@
 </footer>
 
 <button id="backToTop" class="back-to-top"
-    aria-label="Back to top">↑</button>
+    type="button" aria-label="Back to top">↑</button>
 
 <script src="script.js"></script>
 
