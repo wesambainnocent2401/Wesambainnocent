@@ -1,4 +1,3 @@
-
 /* =========================================
    WESAMBA INNOCENT - PORTFOLIO
    Main JavaScript file
@@ -36,6 +35,18 @@ const languageToggle = document.getElementById("languageToggle");
 
 let currentLanguage = "en";
 
+function updatePlaceholders(language) {
+    document.querySelectorAll("[data-en-placeholder]").forEach(element => {
+        const placeholder = language === "sw"
+            ? element.dataset.swPlaceholder
+            : element.dataset.enPlaceholder;
+
+        if (placeholder) {
+            element.placeholder = placeholder;
+        }
+    });
+}
+
 function changeLanguage(language) {
     currentLanguage = language;
 
@@ -58,6 +69,8 @@ function changeLanguage(language) {
             language === "en" ? "SW" : "EN";
     }
 
+    updatePlaceholders(language);
+
     localStorage.setItem("portfolio-language", language);
 }
 
@@ -74,16 +87,10 @@ const savedLanguage = localStorage.getItem("portfolio-language");
 
 if (savedLanguage === "en" || savedLanguage === "sw") {
     changeLanguage(savedLanguage);
+} else {
+    updatePlaceholders(currentLanguage);
 }
-document.querySelectorAll("[data-en-placeholder]").forEach(element => {
-    const placeholder = currentLanguage === "sw"
-        ? element.dataset.swPlaceholder
-        : element.dataset.enPlaceholder;
 
-    if (placeholder) {
-        element.placeholder = placeholder;
-    }
-});
 
 /* 3. Dark and light mode */
 
@@ -302,6 +309,8 @@ const terminalCommands = {
 };
 
 function printTerminalMessage(message, className = "") {
+    if (!terminalOutput) return;
+
     const paragraph = document.createElement("p");
 
     paragraph.textContent = message;
@@ -405,12 +414,96 @@ if (profileImage) {
 }
 
 
-/* 9. Contact form - Formspree integration */
+/* 9. VulnScan screenshot lightbox */
+
+const galleryImages = document.querySelectorAll(
+    ".vulnscan-gallery img"
+);
+
+const imageLightbox = document.getElementById("imageLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const lightboxClose = document.getElementById("lightboxClose");
+
+let previousFocusedElement = null;
+
+function openLightbox(image) {
+    if (!imageLightbox || !lightboxImage || !lightboxCaption) {
+        return;
+    }
+
+    previousFocusedElement = image;
+
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+
+    lightboxCaption.textContent = image.alt;
+
+    imageLightbox.classList.add("show");
+    imageLightbox.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    if (lightboxClose) {
+        lightboxClose.focus();
+    }
+}
+
+function closeLightbox() {
+    if (!imageLightbox) return;
+
+    imageLightbox.classList.remove("show");
+    imageLightbox.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+
+    if (previousFocusedElement) {
+        previousFocusedElement.focus();
+        previousFocusedElement = null;
+    }
+}
+
+galleryImages.forEach(image => {
+    image.addEventListener("click", () => {
+        openLightbox(image);
+    });
+
+    image.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox(image);
+        }
+    });
+});
+
+if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+}
+
+if (imageLightbox) {
+    imageLightbox.addEventListener("click", event => {
+        if (event.target === imageLightbox) {
+            closeLightbox();
+        }
+    });
+}
+
+document.addEventListener("keydown", event => {
+    if (
+        event.key === "Escape" &&
+        imageLightbox &&
+        imageLightbox.classList.contains("show")
+    ) {
+        closeLightbox();
+    }
+});
+
+
+/* 10. Contact form - Formspree integration */
 
 const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
-// Replace this with your actual Formspree endpoint later.
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjbvegn";
 
 if (contactForm && formMessage) {
@@ -425,6 +518,8 @@ if (contactForm && formMessage) {
 
         const submitButton =
             contactForm.querySelector('button[type="submit"]');
+
+        if (!submitButton) return;
 
         const originalText = submitButton.textContent;
 
@@ -451,6 +546,8 @@ if (contactForm && formMessage) {
 
             contactForm.reset();
 
+            updatePlaceholders(currentLanguage);
+
         } catch (error) {
             formMessage.textContent =
                 "Something went wrong. Please try again or email me directly.";
@@ -463,11 +560,10 @@ if (contactForm && formMessage) {
 }
 
 
-/* 10. Buy Me a Coffee link */
+/* 11. Buy Me a Coffee link */
 
 const coffeeLink = document.getElementById("coffeeLink");
 
-// Add your real Buy Me a Coffee profile URL here later.
 const COFFEE_PROFILE_URL = "";
 
 if (coffeeLink) {
@@ -487,7 +583,7 @@ if (coffeeLink) {
 }
 
 
-/* 11. Console welcome message */
+/* 12. Console welcome message */
 
 console.log(
     "%cWesamba Innocent | Cybersecurity Portfolio",
