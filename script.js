@@ -560,28 +560,18 @@ if (contactForm && formMessage) {
 }
 
 
-/* 11. Buy Me a Coffee link */
+/* 11. Support my work - Tihada */
 
 const coffeeLink = document.getElementById("coffeeLink");
 
-const COFFEE_PROFILE_URL = "";
+const SUPPORT_PROFILE_URL =
+    "https://tihada.com/wesamba-innocent";
 
 if (coffeeLink) {
-    if (COFFEE_PROFILE_URL) {
-        coffeeLink.href = COFFEE_PROFILE_URL;
-        coffeeLink.target = "_blank";
-        coffeeLink.rel = "noopener noreferrer";
-    } else {
-        coffeeLink.addEventListener("click", event => {
-            event.preventDefault();
-
-            alert(
-                "My support page is coming soon. Thank you for your interest!"
-            );
-        });
-    }
+    coffeeLink.href = SUPPORT_PROFILE_URL;
+    coffeeLink.target = "_blank";
+    coffeeLink.rel = "noopener noreferrer";
 }
-
 
 /* 12. Console welcome message */
 
