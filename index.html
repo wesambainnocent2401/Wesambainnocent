@@ -1,20 +1,34 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Wesamba Innocent - Aspiring Cybersecurity Professional and Computer Science Student.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Wesamba Innocent - Computer Science student at Kibabii University aiming for a career in cybersecurity.">
     <meta name="theme-color" content="#101713">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wesamba Innocent | Cybersecurity">
+    <meta property="og:description" content="Computer Science student building practical cybersecurity skills. Featured project: VulnScan, a website security scanner.">
+    <meta name="twitter:card" content="summary">
+
     <title>Wesamba Innocent | Cybersecurity</title>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23101713'/><text x='16' y='22' font-size='16' font-weight='700' text-anchor='middle' fill='%2320c878' font-family='Arial'>WI</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="header" id="header">
     <nav class="navbar container">
-        <a href="#home" class="logo">WI<span>.</span></a>
+        <a href="#home" class="logo" aria-label="Home">WI<span>.</span></a>
 
         <button class="menu-toggle" id="menuToggle"
             type="button" aria-label="Open navigation menu"
@@ -26,19 +40,22 @@
             <a href="#focus" data-en="Cybersecurity" data-sw="Usalama wa Mtandao">Cybersecurity</a>
             <a href="#skills" data-en="Skills" data-sw="Ujuzi">Skills</a>
             <a href="#projects" data-en="Projects" data-sw="Miradi">Projects</a>
+            <a href="#certificates" data-en="Certificates" data-sw="Vyeti">Certificates</a>
             <a href="#learning" data-en="Journey" data-sw="Safari Yangu">Journey</a>
             <a href="#contact" data-en="Contact" data-sw="Wasiliana">Contact</a>
 
-            <button id="languageToggle" class="language-toggle"
-                type="button" aria-label="Switch language">SW</button>
+            <div class="nav-tools">
+                <button id="languageToggle" class="icon-btn"
+                    type="button" aria-label="Switch to Kiswahili">SW</button>
 
-            <button id="themeToggle" class="theme-toggle"
-                type="button" aria-label="Switch theme">☀</button>
+                <button id="themeToggle" class="icon-btn"
+                    type="button" aria-label="Switch to light mode">☀</button>
+            </div>
         </div>
     </nav>
 </header>
 
-<main>
+<main id="main">
 
     <!-- HOME -->
     <section class="hero section" id="home">
@@ -50,18 +67,13 @@
             </div>
 
             <div class="hero-text">
-                <p class="eyebrow"
-                    data-en="WELCOME TO MY DIGITAL SPACE"
-                    data-sw="KARIBU KWENYE UKURASA WANGU">
-                    WELCOME TO MY DIGITAL SPACE
+                <h1>Wesamba Innocent</h1>
+
+                <p class="hero-role"
+                    data-en="Computer Science student aiming for cybersecurity"
+                    data-sw="Mwanafunzi wa Sayansi ya Kompyuta, nikilenga usalama wa mtandao">
+                    Computer Science student aiming for cybersecurity
                 </p>
-
-                <h1>Wesamba <span>Innocent</span></h1>
-
-                <h2 data-en="Aspiring Cybersecurity Professional | Computer Science Student"
-                    data-sw="Mtaalamu Tarajiwa wa Usalama wa Mtandao | Mwanafunzi wa Sayansi ya Kompyuta">
-                    Aspiring Cybersecurity Professional | Computer Science Student
-                </h2>
 
                 <p class="tagline"
                     data-en="Think Like an Attacker. Defend Like a Professional."
@@ -70,37 +82,25 @@
                 </p>
 
                 <p class="hero-description"
-                    data-en="I am a Computer Science student passionate about cybersecurity, continuous learning and protecting digital systems."
-                    data-sw="Mimi ni mwanafunzi wa Sayansi ya Kompyuta ninayependa usalama wa mtandao, kujifunza kila wakati na kulinda mifumo ya kidijitali.">
-                    I am a Computer Science student passionate about cybersecurity,
-                    continuous learning and protecting digital systems.
+                    data-en="I'm a first-year student at Kibabii University. I build small tools to learn how systems break and how to protect them."
+                    data-sw="Mimi ni mwanafunzi wa mwaka wa kwanza katika Chuo Kikuu cha Kibabii. Ninajenga zana ndogo ili kujifunza jinsi mifumo inavyovunjika na jinsi ya kuilinda.">
+                    I'm a first-year student at Kibabii University. I build small tools to learn how systems break and how to protect them.
                 </p>
-
-                <a href="#about" class="text-link"
-                    data-en="Read More" data-sw="Soma Zaidi">Read More</a>
 
                 <div class="hero-buttons">
                     <a href="#projects" class="btn btn-primary"
-                        data-en="Explore My Work" data-sw="Tazama Kazi Zangu">
-                        Explore My Work
-                    </a>
+                        data-en="See my work" data-sw="Tazama kazi zangu">See my work</a>
 
                     <a href="assets/cv.pdf" class="btn btn-outline" download
-                        data-en="Download My CV" data-sw="Pakua Wasifu Wangu">
-                        Download My CV
-                    </a>
+                        data-en="Download CV" data-sw="Pakua wasifu">Download CV</a>
 
                     <a href="#contact" class="btn btn-outline"
-                        data-en="Contact Me" data-sw="Wasiliana Nami">
-                        Contact Me
-                    </a>
+                        data-en="Contact me" data-sw="Wasiliana nami">Contact me</a>
 
                     <a href="https://github.com/wesambainnocent2401"
                         class="btn btn-outline" target="_blank"
                         rel="noopener noreferrer"
-                        data-en="View GitHub" data-sw="Tazama GitHub">
-                        View GitHub
-                    </a>
+                        data-en="GitHub" data-sw="GitHub">GitHub</a>
                 </div>
             </div>
         </div>
@@ -110,47 +110,41 @@
     <section class="section" id="about">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="GET TO KNOW ME" data-sw="NIFAHAMU ZAIDI">
-                    GET TO KNOW ME
-                </p>
-                <h2 data-en="About Me" data-sw="Kunihusu">About Me</h2>
+                <h2 data-en="About me" data-sw="Kunihusu">About me</h2>
             </div>
 
             <div class="about-content">
                 <div class="about-text">
-                    <p data-en="I am a Computer Science student at Kibabii University with a strong interest in cybersecurity. I enjoy understanding how digital systems work, identifying potential weaknesses and learning how to protect information and systems."
-                       data-sw="Mimi ni mwanafunzi wa Sayansi ya Kompyuta katika Chuo Kikuu cha Kibabii ninayevutiwa sana na usalama wa mtandao. Napenda kuelewa jinsi mifumo ya kidijitali inavyofanya kazi, kutambua udhaifu unaoweza kuwepo na kujifunza jinsi ya kulinda taarifa na mifumo.">
-                        I am a Computer Science student at Kibabii University with a strong interest in cybersecurity. I enjoy understanding how digital systems work, identifying potential weaknesses and learning how to protect information and systems.
+                    <p data-en="I'm a Computer Science student at Kibabii University. I like finding out how digital systems work, where they can fail, and how to protect the information inside them."
+                       data-sw="Mimi ni mwanafunzi wa Sayansi ya Kompyuta katika Chuo Kikuu cha Kibabii. Napenda kujua jinsi mifumo ya kidijitali inavyofanya kazi, inapoweza kushindwa, na jinsi ya kulinda taarifa zilizomo.">
+                        I'm a Computer Science student at Kibabii University. I like finding out how digital systems work, where they can fail, and how to protect the information inside them.
                     </p>
 
-                    <p data-en="My interests include offensive and defensive security, ethical hacking, vulnerability assessment and system protection. I am continuously developing my technical skills through study and practical projects."
-                       data-sw="Ninavutiwa na usalama wa kushambulia na kujilinda, udukuzi wa kimaadili, tathmini ya udhaifu wa mifumo na ulinzi wa mifumo. Ninaendelea kukuza ujuzi wangu wa kiteknolojia kupitia masomo na miradi ya vitendo.">
-                        My interests include offensive and defensive security, ethical hacking, vulnerability assessment and system protection. I am continuously developing my technical skills through study and practical projects.
+                    <p data-en="I'm interested in offensive and defensive security, ethical hacking, vulnerability assessment and system protection. I learn by studying and by building practical projects."
+                       data-sw="Ninavutiwa na usalama wa kushambulia na wa kujilinda, udukuzi wa kimaadili, tathmini ya udhaifu na ulinzi wa mifumo. Ninajifunza kwa kusoma na kujenga miradi ya vitendo.">
+                        I'm interested in offensive and defensive security, ethical hacking, vulnerability assessment and system protection. I learn by studying and by building practical projects.
                     </p>
                 </div>
 
-                <div class="info-cards">
-                    <article class="info-card">
-                        <h3 data-en="Education" data-sw="Elimu">Education</h3>
-                        <p data-en="BSc Computer Science" data-sw="Shahada ya Sayansi ya Kompyuta">BSc Computer Science</p>
-                        <p data-en="Kibabii University, Kenya" data-sw="Chuo Kikuu cha Kibabii, Kenya">Kibabii University, Kenya</p>
-                    </article>
+                <dl class="facts">
+                    <dt data-en="Studying" data-sw="Ninasomea">Studying</dt>
+                    <dd data-en="BSc Computer Science, Kibabii University, Kenya"
+                        data-sw="Shahada ya Sayansi ya Kompyuta, Chuo Kikuu cha Kibabii, Kenya">
+                        BSc Computer Science, Kibabii University, Kenya
+                    </dd>
 
-                    <article class="info-card">
-                        <h3 data-en="Interests" data-sw="Ninachopenda">Interests</h3>
-                        <p data-en="Ethical Hacking" data-sw="Udukuzi wa Kimaadili">Ethical Hacking</p>
-                        <p data-en="Security Operations" data-sw="Shughuli za Usalama">Security Operations</p>
-                    </article>
+                    <dt data-en="Interests" data-sw="Ninachopenda">Interests</dt>
+                    <dd data-en="Ethical hacking, security operations"
+                        data-sw="Udukuzi wa kimaadili, shughuli za usalama">
+                        Ethical hacking, security operations
+                    </dd>
 
-                    <article class="info-card">
-                        <h3 data-en="Career Goals" data-sw="Malengo ya Kazi">Career Goals</h3>
-                        <p data-en="Develop practical cybersecurity skills."
-                           data-sw="Kukuza ujuzi wa vitendo katika usalama wa mtandao.">
-                            Develop practical cybersecurity skills.
-                        </p>
-                    </article>
-                </div>
+                    <dt data-en="Goal" data-sw="Lengo">Goal</dt>
+                    <dd data-en="Build practical cybersecurity skills"
+                        data-sw="Kukuza ujuzi wa vitendo katika usalama wa mtandao">
+                        Build practical cybersecurity skills
+                    </dd>
+                </dl>
             </div>
         </div>
     </section>
@@ -159,23 +153,15 @@
     <section class="section" id="focus">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="MY AREAS OF INTEREST" data-sw="MAENEO NINAYOVUTIWA NAYO">
-                    MY AREAS OF INTEREST
-                </p>
-                <h2 data-en="Cybersecurity Focus" data-sw="Maeneo ya Usalama wa Mtandao">
-                    Cybersecurity Focus
-                </h2>
+                <h2 data-en="Cybersecurity focus" data-sw="Maeneo ya Usalama wa Mtandao">Cybersecurity focus</h2>
             </div>
 
             <div class="focus-grid">
                 <article class="focus-card">
-                    <h3 data-en="Offensive Security" data-sw="Usalama wa Kushambulia">
-                        Offensive Security
-                    </h3>
-                    <p data-en="Learning how security weaknesses are identified through authorized testing."
-                       data-sw="Kujifunza jinsi udhaifu wa kiusalama unavyotambuliwa kupitia majaribio yaliyoidhinishwa.">
-                        Learning how security weaknesses are identified through authorized testing.
+                    <h3 data-en="Offensive security" data-sw="Usalama wa kushambulia">Offensive security</h3>
+                    <p data-en="Learning how weaknesses are found through authorised testing."
+                       data-sw="Kujifunza jinsi udhaifu unavyotambuliwa kupitia majaribio yaliyoidhinishwa.">
+                        Learning how weaknesses are found through authorised testing.
                     </p>
                     <ul>
                         <li data-en="Ethical hacking fundamentals" data-sw="Misingi ya udukuzi wa kimaadili">Ethical hacking fundamentals</li>
@@ -186,12 +172,10 @@
                 </article>
 
                 <article class="focus-card">
-                    <h3 data-en="Defensive Security" data-sw="Usalama wa Kujilinda">
-                        Defensive Security
-                    </h3>
-                    <p data-en="Exploring methods used to protect systems, networks and digital information."
-                       data-sw="Kuchunguza mbinu zinazotumika kulinda mifumo, mitandao na taarifa za kidijitali.">
-                        Exploring methods used to protect systems, networks and digital information.
+                    <h3 data-en="Defensive security" data-sw="Usalama wa kujilinda">Defensive security</h3>
+                    <p data-en="Exploring how systems, networks and information are protected."
+                       data-sw="Kuchunguza jinsi mifumo, mitandao na taarifa zinavyolindwa.">
+                        Exploring how systems, networks and information are protected.
                     </p>
                     <ul>
                         <li data-en="Security monitoring" data-sw="Ufuatiliaji wa usalama">Security monitoring</li>
@@ -208,66 +192,54 @@
     <section class="section" id="skills">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="WHAT I AM DEVELOPING" data-sw="UJUZI NINAOKUZA">
-                    WHAT I AM DEVELOPING
-                </p>
-                <h2 data-en="Technical Skills" data-sw="Ujuzi wa Kiteknolojia">
-                    Technical Skills
-                </h2>
+                <h2 data-en="Technical skills" data-sw="Ujuzi wa kiteknolojia">Technical skills</h2>
             </div>
 
-            <div class="skills-grid">
-                <article class="skill-card">
-                    <h3 data-en="Programming" data-sw="Upangaji wa Kompyuta">Programming</h3>
-                    <p>Python, JavaScript, Java, C, HTML and CSS.</p>
-                    <span data-en="Currently Learning" data-sw="Ninajifunza Kwa Sasa">Currently Learning</span>
-                </article>
+            <ul class="skill-list">
+                <li>
+                    <h3 data-en="Programming" data-sw="Upangaji wa kompyuta">Programming</h3>
+                    <p data-en="Python, JavaScript, C, HTML and CSS."
+                       data-sw="Python, JavaScript, C, HTML na CSS.">
+                        Python, JavaScript, C, HTML and CSS.
+                    </p>
+                    <span class="status" data-en="Learning" data-sw="Ninajifunza">Learning</span>
+                </li>
 
-                <article class="skill-card">
-                    <h3 data-en="Cybersecurity" data-sw="Usalama wa Mtandao">Cybersecurity</h3>
+                <li>
+                    <h3 data-en="Cybersecurity" data-sw="Usalama wa mtandao">Cybersecurity</h3>
                     <p data-en="Ethical hacking, vulnerability assessment and web security."
                        data-sw="Udukuzi wa kimaadili, tathmini ya udhaifu na usalama wa wavuti.">
                         Ethical hacking, vulnerability assessment and web security.
                     </p>
-                    <span data-en="Practising" data-sw="Ninafanya Mazoezi">Practising</span>
-                </article>
+                    <span class="status" data-en="Practising" data-sw="Ninafanya mazoezi">Practising</span>
+                </li>
 
-                <article class="skill-card">
-                    <h3 data-en="Systems & Networking" data-sw="Mifumo na Mitandao">Systems & Networking</h3>
+                <li>
+                    <h3 data-en="Systems and networking" data-sw="Mifumo na mitandao">Systems and networking</h3>
                     <p data-en="Linux fundamentals, terminal commands and computer networking."
                        data-sw="Misingi ya Linux, amri za terminali na mitandao ya kompyuta.">
                         Linux fundamentals, terminal commands and computer networking.
                     </p>
-                    <span data-en="Currently Learning" data-sw="Ninajifunza Kwa Sasa">Currently Learning</span>
-                </article>
+                    <span class="status" data-en="Learning" data-sw="Ninajifunza">Learning</span>
+                </li>
 
-                <article class="skill-card">
-                    <h3 data-en="Artificial Intelligence" data-sw="Akili Bandia">Artificial Intelligence</h3>
-                    <p data-en="AI-assisted coding, prompt engineering, AI applications and cybersecurity research."
-                       data-sw="Uandishi wa programu kwa msaada wa AI, uandishi wa maelekezo ya AI, programu za AI na utafiti wa usalama wa mtandao.">
-                        AI-assisted coding, prompt engineering, AI applications and cybersecurity research.
+                <li>
+                    <h3 data-en="Artificial intelligence" data-sw="Akili bandia">Artificial intelligence</h3>
+                    <p data-en="AI-assisted coding, prompt writing and AI tools for security research."
+                       data-sw="Uandishi wa programu kwa msaada wa AI, uandishi wa maelekezo ya AI na zana za AI kwa utafiti wa usalama.">
+                        AI-assisted coding, prompt writing and AI tools for security research.
                     </p>
-                    <span data-en="Exploring" data-sw="Ninachunguza">Exploring</span>
-                </article>
-            </div>
+                    <span class="status" data-en="Exploring" data-sw="Ninachunguza">Exploring</span>
+                </li>
+            </ul>
         </div>
     </section>
 
     <!-- PROJECTS -->
     <section class="section" id="projects">
         <div class="container">
-
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="MY PRACTICAL WORK"
-                    data-sw="KAZI ZANGU ZA VITENDO">
-                    MY PRACTICAL WORK
-                </p>
-
-                <h2 data-en="Featured Project" data-sw="Mradi Mkuu">
-                    Featured Project
-                </h2>
+                <h2 data-en="Featured project" data-sw="Mradi mkuu">Featured project</h2>
             </div>
 
             <div class="project-showcase">
@@ -301,34 +273,23 @@
                 </div>
 
                 <div class="project-details">
-
-                    <p class="eyebrow"
-                        data-en="FLAGSHIP PROJECT"
-                        data-sw="MRADI MKUU">
-                        FLAGSHIP PROJECT
-                    </p>
-
                     <h3>VulnScan</h3>
 
-                    <p
-                        data-en="A web-based security scanner built to help website owners identify common security weaknesses. It performs automated checks and generates reports explaining security findings and possible improvements."
-                        data-sw="Kichanganuzi cha usalama wa tovuti kinachosaidia wamiliki kutambua udhaifu wa kawaida wa kiusalama. Hufanya ukaguzi wa kiotomatiki na kutoa ripoti zinazoeleza matokeo na maboresho yanayowezekana.">
-                        A web-based security scanner built to help website owners
-                        identify common security weaknesses. It performs automated
-                        checks and generates reports explaining security findings
-                        and possible improvements.
+                    <p data-en="A web-based security scanner that helps website owners find common weaknesses. It runs automated checks and produces a report that explains each finding and how to fix it."
+                       data-sw="Kichanganuzi cha usalama wa tovuti kinachosaidia wamiliki kupata udhaifu wa kawaida. Hufanya ukaguzi wa kiotomatiki na kutoa ripoti inayoeleza kila tatizo na jinsi ya kulirekebisha.">
+                        A web-based security scanner that helps website owners find common weaknesses. It runs automated checks and produces a report that explains each finding and how to fix it.
                     </p>
 
-                    <h4>Key Features</h4>
+                    <h4 data-en="Key features" data-sw="Vipengele muhimu">Key features</h4>
 
                     <ul class="project-features">
-                        <li>Website ownership verification</li>
-                        <li>HTTPS and SSL certificate checks</li>
-                        <li>TLS protocol checks</li>
-                        <li>Security headers and cookie checks</li>
-                        <li>Exposed file checks</li>
-                        <li>Security findings with severity levels</li>
-                        <li>PDF security report generation</li>
+                        <li data-en="Website ownership verification" data-sw="Uthibitisho wa umiliki wa tovuti">Website ownership verification</li>
+                        <li data-en="HTTPS and SSL certificate checks" data-sw="Ukaguzi wa HTTPS na cheti cha SSL">HTTPS and SSL certificate checks</li>
+                        <li data-en="TLS protocol checks" data-sw="Ukaguzi wa itifaki ya TLS">TLS protocol checks</li>
+                        <li data-en="Security header and cookie checks" data-sw="Ukaguzi wa vichwa vya usalama na vidakuzi">Security header and cookie checks</li>
+                        <li data-en="Exposed file checks" data-sw="Ukaguzi wa faili zilizowekwa wazi">Exposed file checks</li>
+                        <li data-en="Findings ranked by severity" data-sw="Matokeo yaliyopangwa kwa kiwango cha ukali">Findings ranked by severity</li>
+                        <li data-en="PDF security report" data-sw="Ripoti ya usalama ya PDF">PDF security report</li>
                     </ul>
 
                     <div class="project-tech">
@@ -340,56 +301,75 @@
                     </div>
 
                     <div class="project-buttons">
-
                         <a href="https://vulnscan-pryg.onrender.com"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="btn btn-primary">
-                            Live Demo
-                        </a>
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary"
+                            data-en="Live demo" data-sw="Mfano hai">Live demo</a>
 
                         <a href="https://github.com/wesambainnocent2401/vulnscan"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="btn btn-outline">
-                            GitHub Source
-                        </a>
-
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline"
+                            data-en="Source on GitHub" data-sw="Msimbo kwenye GitHub">Source on GitHub</a>
                     </div>
 
-                    <p class="ethics-note">
-                        Ethical use: Only scan websites you own or have explicit
-                        permission to test. VulnScan performs automated checks
-                        and does not replace a full security audit.
+                    <p class="ethics-note"
+                        data-en="Only scan websites you own or have written permission to test. VulnScan runs automated checks and does not replace a full security audit."
+                        data-sw="Changanua tu tovuti unazomiliki au ulizopewa ruhusa ya maandishi kuzijaribu. VulnScan hufanya ukaguzi wa kiotomatiki na haichukui nafasi ya ukaguzi kamili wa usalama.">
+                        Only scan websites you own or have written permission to test. VulnScan runs automated checks and does not replace a full security audit.
                     </p>
-
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates">
+        <div class="container">
+            <div class="section-heading">
+                <h2 data-en="Certificates" data-sw="Vyeti">Certificates</h2>
+            </div>
+
+            <ul class="cert-list">
+                <li class="certification-card">
+                    <div>
+                        <h3>Cloud &amp; VPS Explained</h3>
+                        <p data-en="Truehost Labs, 14 Dec 2026" data-sw="Truehost Labs, 14 Des 2026">Truehost Labs, 14 Dec 2026</p>
+                    </div>
+                    <span class="result" data-en="Score 12/12" data-sw="Alama 12/12">Score 12/12</span>
+                </li>
+
+                <li class="certification-card">
+                    <div>
+                        <h3>Shared Hosting Explained</h3>
+                        <p data-en="Truehost Labs, 14 Dec 2026" data-sw="Truehost Labs, 14 Des 2026">Truehost Labs, 14 Dec 2026</p>
+                    </div>
+                    <span class="result" data-en="Score 8/10" data-sw="Alama 8/10">Score 8/10</span>
+                </li>
+
+                <li class="certification-card">
+                    <div>
+                        <h3>7 Days of Cyber Security</h3>
+                        <p data-en="Truehost Labs, 16 Dec 2026. Certificate ID TC-CS-K9HHJL"
+                           data-sw="Truehost Labs, 16 Des 2026. Kitambulisho cha cheti TC-CS-K9HHJL">
+                            Truehost Labs, 16 Dec 2026. Certificate ID TC-CS-K9HHJL
+                        </p>
+                    </div>
+                    <span class="result" data-en="All 7 daily checks passed" data-sw="Ukaguzi wote 7 wa kila siku umepita">All 7 daily checks passed</span>
+                </li>
+            </ul>
         </div>
     </section>
 
     <!-- LEARNING JOURNEY -->
     <section class="section" id="learning">
         <div class="container">
-
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="MY DEVELOPMENT"
-                    data-sw="MAENDELEO YANGU">
-                    MY DEVELOPMENT
-                </p>
-
-                <h2 data-en="Learning Journey" data-sw="Safari Yangu ya Kujifunza">
-                    Learning Journey
-                </h2>
+                <h2 data-en="Learning journey" data-sw="Safari yangu ya kujifunza">Learning journey</h2>
             </div>
 
             <div class="journey-content">
-
                 <div class="journey-card">
-                    <h3 data-en="Current Learning Areas" data-sw="Maeneo Ninayojifunza Kwa Sasa">
-                        Current Learning Areas
-                    </h3>
+                    <h3 data-en="Learning now" data-sw="Ninachojifunza sasa">Learning now</h3>
 
                     <ul>
                         <li data-en="Python programming" data-sw="Upangaji wa programu kwa Python">Python programming</li>
@@ -401,16 +381,13 @@
                 </div>
 
                 <div class="journey-card">
-                    <h3 data-en="My Next Goals" data-sw="Malengo Yangu Yanayofuata">
-                        My Next Goals
-                    </h3>
+                    <h3 data-en="Next goals" data-sw="Malengo yanayofuata">Next goals</h3>
 
-                    <p data-en="Strengthen my programming and networking foundations, complete practical security projects and continue learning defensive and offensive security."
-                       data-sw="Kuimarisha misingi yangu ya upangaji programu na mitandao, kukamilisha miradi ya vitendo ya usalama na kuendelea kujifunza usalama wa kujilinda na kushambulia.">
-                        Strengthen my programming and networking foundations, complete practical security projects and continue learning defensive and offensive security.
+                    <p data-en="Strengthen my programming and networking foundations, finish more practical security projects, and keep learning both defensive and offensive security."
+                       data-sw="Kuimarisha misingi yangu ya upangaji programu na mitandao, kukamilisha miradi zaidi ya vitendo ya usalama, na kuendelea kujifunza usalama wa kujilinda na kushambulia.">
+                        Strengthen my programming and networking foundations, finish more practical security projects, and keep learning both defensive and offensive security.
                     </p>
                 </div>
-
             </div>
         </div>
     </section>
@@ -419,13 +396,7 @@
     <section class="section" id="terminal">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="INTERACTIVE EXPERIENCE" data-sw="UZOEFU WA KUSHIRIKI">
-                    INTERACTIVE EXPERIENCE
-                </p>
-                <h2 data-en="Explore My Terminal" data-sw="Chunguza Terminali Yangu">
-                    Explore My Terminal
-                </h2>
+                <h2 data-en="Try my terminal" data-sw="Jaribu terminali yangu">Try my terminal</h2>
             </div>
 
             <div class="terminal-window">
@@ -434,14 +405,14 @@
                     <p>wesamba@portfolio:~</p>
                 </div>
 
-                <div class="terminal-output" id="terminalOutput">
+                <div class="terminal-output" id="terminalOutput" aria-live="polite">
                     <p data-en="Welcome to Wesamba's portfolio terminal."
                        data-sw="Karibu kwenye terminali ya wasifu wa Wesamba.">
                         Welcome to Wesamba's portfolio terminal.
                     </p>
-                    <p data-en="Type help to see available commands."
+                    <p data-en="Type help to see the available commands."
                        data-sw="Andika help ili kuona amri zinazopatikana.">
-                        Type <strong>help</strong> to see available commands.
+                        Type help to see the available commands.
                     </p>
                 </div>
 
@@ -451,45 +422,8 @@
                         placeholder="Type a command..."
                         data-en-placeholder="Type a command..."
                         data-sw-placeholder="Andika amri..."
-                        autocomplete="off">
+                        autocomplete="off" autocapitalize="none" spellcheck="false">
                 </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- STATISTICS -->
-    <section class="section" id="statistics">
-        <div class="container">
-            <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="MY CURRENT SNAPSHOT" data-sw="MUHTASARI WA HALI YANGU">
-                    MY CURRENT SNAPSHOT
-                </p>
-                <h2 data-en="Learning & Progress" data-sw="Kujifunza na Maendeleo">
-                    Learning & Progress
-                </h2>
-            </div>
-
-            <div class="stats-grid">
-                <div class="stat-card">
-                    <h3 data-count="1">0</h3>
-                    <p data-en="Featured Project" data-sw="Mradi Mkuu">Featured Project</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3 data-count="2">0</h3>
-                    <p data-en="Security Focus Areas" data-sw="Maeneo ya Usalama">Security Focus Areas</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3 data-count="4">0</h3>
-                    <p data-en="Learning Categories" data-sw="Makundi ya Kujifunza">Learning Categories</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3 data-count="0">0</h3>
-                    <p data-en="Earned Certifications" data-sw="Vyeti Nilivyopata">Earned Certifications</p>
-                </div>
             </div>
         </div>
     </section>
@@ -498,16 +432,10 @@
     <section class="section" id="contact">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="LET'S CONNECT" data-sw="TUWASILIANE">
-                    LET'S CONNECT
-                </p>
-
-                <h2 data-en="Contact Me" data-sw="Wasiliana Nami">Contact Me</h2>
-
-                <p data-en="Open to mentorship, internship opportunities and meaningful technology collaborations."
-                   data-sw="Niko tayari kupokea ushauri wa kitaalamu, fursa za mafunzo kazini na kushirikiana katika miradi yenye manufaa ya kiteknolojia.">
-                    Open to mentorship, internship opportunities and meaningful technology collaborations.
+                <h2 data-en="Contact me" data-sw="Wasiliana nami">Contact me</h2>
+                <p data-en="I'm open to mentorship, internships and technology projects worth working on."
+                   data-sw="Niko tayari kwa ushauri wa kitaalamu, mafunzo kazini na miradi ya kiteknolojia yenye manufaa.">
+                    I'm open to mentorship, internships and technology projects worth working on.
                 </p>
             </div>
 
@@ -516,49 +444,51 @@
                     <input type="text" name="name"
                         placeholder="Your full name"
                         data-en-placeholder="Your full name"
-                        data-sw-placeholder="Majina yako kamili" required>
+                        data-sw-placeholder="Majina yako kamili"
+                        aria-label="Your full name" autocomplete="name" required>
 
                     <input type="email" name="email"
                         placeholder="Your email address"
                         data-en-placeholder="Your email address"
-                        data-sw-placeholder="Anwani yako ya barua pepe" required>
+                        data-sw-placeholder="Anwani yako ya barua pepe"
+                        aria-label="Your email address" autocomplete="email" required>
 
                     <input type="text" name="subject"
                         placeholder="Subject"
                         data-en-placeholder="Subject"
-                        data-sw-placeholder="Mada" required>
+                        data-sw-placeholder="Mada"
+                        aria-label="Subject" required>
 
                     <textarea name="message"
                         placeholder="Your message"
                         data-en-placeholder="Your message"
                         data-sw-placeholder="Ujumbe wako"
+                        aria-label="Your message"
                         rows="6" required></textarea>
 
+                    <!-- spam trap: real visitors never see or fill this -->
+                    <input type="text" name="_gotcha" class="hp"
+                        tabindex="-1" autocomplete="off" aria-hidden="true">
+
                     <button type="submit" class="btn btn-primary"
-                        data-en="Send Message" data-sw="Tuma Ujumbe">
-                        Send Message
-                    </button>
+                        data-en="Send message" data-sw="Tuma ujumbe">Send message</button>
 
                     <p id="formMessage" aria-live="polite"></p>
                 </form>
 
                 <div class="contact-details">
-                    <h3 data-en="Get in Touch" data-sw="Wasiliana Nami">Get in Touch</h3>
+                    <h3 data-en="Get in touch" data-sw="Wasiliana nami">Get in touch</h3>
 
                     <p>
                         <span data-en="Email:" data-sw="Barua pepe:">Email:</span>
-                        <a href="mailto:com0063g26@student.kibu.co.ke">
-                            com0063g26@student.kibu.co.ke
-                        </a>
+                        <a href="mailto:com0063g26@student.kibu.co.ke">com0063g26@student.kibu.co.ke</a>
                     </p>
 
-                    <p>
-                        <span data-en="Location: Kenya" data-sw="Mahali: Kenya">Location: Kenya</span>
-                    </p>
+                    <p data-en="Location: Kenya" data-sw="Mahali: Kenya">Location: Kenya</p>
 
-                    <p data-en="Availability: Open to learning opportunities."
-                       data-sw="Upatikanaji: Niko tayari kwa fursa za kujifunza.">
-                        Availability: Open to learning opportunities.
+                    <p data-en="Availability: open to learning opportunities."
+                       data-sw="Upatikanaji: niko tayari kwa fursa za kujifunza.">
+                        Availability: open to learning opportunities.
                     </p>
                 </div>
             </div>
@@ -569,14 +499,7 @@
     <section class="section" id="social">
         <div class="container">
             <div class="section-heading">
-                <p class="eyebrow"
-                    data-en="FIND ME ONLINE" data-sw="NIPATE MTANDAONI">
-                    FIND ME ONLINE
-                </p>
-
-                <h2 data-en="Connect With Me" data-sw="Ungana Nami">
-                    Connect With Me
-                </h2>
+                <h2 data-en="Find me online" data-sw="Nipate mtandaoni">Find me online</h2>
             </div>
 
             <div class="social-grid">
@@ -602,32 +525,22 @@
     <section class="section" id="support">
         <div class="container">
             <div class="support-card">
-                <p class="eyebrow"
-                    data-en="SUPPORT MY LEARNING" data-sw="UNGA MKONO MASOMO YANGU">
-                    SUPPORT MY LEARNING
-                </p>
+                <h2 data-en="Support my learning" data-sw="Unga mkono masomo yangu">Support my learning</h2>
 
-                <h2 data-en="Help Me Keep Building" data-sw="Nisaidie Kuendelea Kujenga">
-                    Help Me Keep Building
-                </h2>
-
-                <p data-en="Your support can help me continue learning cybersecurity, improving my skills and building useful technology projects."
-                   data-sw="Msaada wako unaweza kunisaidia kuendelea kujifunza usalama wa mtandao, kuboresha ujuzi wangu na kujenga miradi muhimu ya kiteknolojia.">
-                    Your support can help me continue learning cybersecurity,
-                    improving my skills and building useful technology projects.
+                <p data-en="If my projects help you, you can support me. It goes toward learning cybersecurity and building more useful tools."
+                   data-sw="Ikiwa miradi yangu inakusaidia, unaweza kuniunga mkono. Msaada huo unaenda kwenye kujifunza usalama wa mtandao na kujenga zana zaidi zenye manufaa.">
+                    If my projects help you, you can support me. It goes toward learning cybersecurity and building more useful tools.
                 </p>
 
                 <a href="#" id="coffeeLink" class="btn btn-primary"
-                    data-en="Buy Me a Coffee" data-sw="Ninunulie Kahawa">
-                    Buy Me a Coffee
-                </a>
+                    data-en="Buy me a coffee" data-sw="Ninunulie kahawa">Buy me a coffee</a>
             </div>
         </div>
     </section>
 
 </main>
 
-<!-- VULNSCAN IMAGE PREVIEW -->
+<!-- VULNSCAN IMAGE LIGHTBOX -->
 <div class="image-lightbox"
     id="imageLightbox"
     role="dialog"
@@ -638,37 +551,12 @@
     <button type="button"
         class="lightbox-close"
         id="lightboxClose"
-        aria-label="Close image preview">
-        &times;
-    </button>
+        aria-label="Close image preview">&times;</button>
 
     <div class="lightbox-content">
         <img src="" alt="" id="lightboxImage">
         <p id="lightboxCaption"></p>
     </div>
-    <!-- VULNSCAN IMAGE LIGHTBOX -->
-<div class="image-lightbox"
-    id="imageLightbox"
-    role="dialog"
-    aria-modal="true"
-    aria-label="VulnScan screenshot preview"
-    aria-hidden="true">
-
-    <button type="button"
-        class="lightbox-close"
-        id="lightboxClose"
-        aria-label="Close image preview">
-        &times;
-    </button>
-
-    <div class="lightbox-content">
-        <img src=""
-            alt=""
-            id="lightboxImage">
-
-        <p id="lightboxCaption"></p>
-    </div>
-</div>
 </div>
 
 <!-- FOOTER -->
@@ -676,23 +564,9 @@
     <div class="container">
         <h2>WI<span>.</span></h2>
 
-        <p data-en="Learning continuously. Building responsibly. Exploring ways to make digital systems safer."
-           data-sw="Ninaendelea kujifunza. Ninajenga kwa uwajibikaji. Nachunguza njia za kufanya mifumo ya kidijitali kuwa salama zaidi.">
-            Learning continuously. Building responsibly.
-            Exploring ways to make digital systems safer.
-        </p>
-
-        <p class="footer-signature">
-            <span class="status-dot"></span>
-            <span data-en="SYSTEM STATUS: LEARNING & BUILDING"
-                  data-sw="HALI YA MFUMO: KUJIFUNZA NA KUJENGA">
-                SYSTEM STATUS: LEARNING & BUILDING
-            </span>
-        </p>
-
-        <p data-en="Keep Learning. Keep Building. Keep Securing."
-           data-sw="Endelea Kujifunza. Endelea Kujenga. Endelea Kulinda.">
-            Keep Learning. Keep Building. Keep Securing.
+        <p data-en="Learning, building and trying to make digital systems a bit safer."
+           data-sw="Ninajifunza, ninajenga na ninajaribu kufanya mifumo ya kidijitali kuwa salama zaidi.">
+            Learning, building and trying to make digital systems a bit safer.
         </p>
 
         <p class="copyright"
